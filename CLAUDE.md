@@ -13,3 +13,9 @@ Hard rules (see `docs/constitution.md`):
 Active feature plan: `specs/001-claude-mcp-stack/plan.md`
 Spec: `specs/001-claude-mcp-stack/spec.md` · Constitution: `docs/constitution.md`
 <!-- SPECKIT END -->
+
+## Estado
+
+- **Qué es**: Instalador agent-first de un conjunto curado de servidores MCP de finanzas y research. Público en GitHub.
+- **Estado**: la spec `001-claude-mcp-stack` está cerrada; ambos repos publicados y verificados.
+- **Siguiente**: mantenimiento. Sin trabajo activo.
